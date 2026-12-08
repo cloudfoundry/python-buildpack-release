@@ -1,8 +1,8 @@
-python-buildpack/python_buildpack-cflinuxfs4-v1.9.9.zip:
-  size: 5974096
-  object_id: 6765fe87-9788-42ed-444f-4b8c7bfb2966
-  sha: sha256:d54dee109d52ae3f94ddfa8057c7ec054b1e87bbd7431ac41fc595c1550435f4
-python-buildpack/python_buildpack-cflinuxfs5-v1.9.9.zip:
-  size: 5973843
-  object_id: 5d248b46-3207-42d0-72d6-12defe3afd4a
-  sha: sha256:4faf6d9321eea82c60575e1e95c129cf1eb38eb9a440b93527808be3b6109de5
+python-buildpack/python_buildpack-cflinuxfs4-v1.9.10.zip:
+  size: 5989797
+  object_id: 003fa9b0-91db-4485-6764-f2e9f3d492a2
+  sha: sha256:55b085060f5ac21429c6165c9ca2a03e8a61183d6b9e3b574dc41801dbfe3f92
+python-buildpack/python_buildpack-cflinuxfs5-v1.9.10.zip:
+  size: 5989530
+  object_id: 9ed957b8-3f7c-4e97-6163-ecf56ee27d4b
+  sha: sha256:c1f36b53bc5ea047c2cfde8ed67c4ec0ba59f07a248d34b94e39aea13f6f1b86
