@@ -1,0 +1,27 @@
+name: python-buildpack
+version: 1.9.10
+commit_hash: c4cdc39
+uncommitted_changes: false
+jobs:
+- name: python-buildpack
+  version: baa763356fa9d3a422c5d070c98b1f6c217d5d6e0a544d6f530d68057b6fbcf1
+  fingerprint: baa763356fa9d3a422c5d070c98b1f6c217d5d6e0a544d6f530d68057b6fbcf1
+  sha1: sha256:649a3dd1cef53e6f6ce4a2b996bdd8863d7a5a902e8536b4f1da7873f1241e67
+  packages:
+  - python-buildpack-cflinuxfs5
+  - python-buildpack-cflinuxfs4
+packages:
+- name: python-buildpack-cflinuxfs4
+  version: 19a28e245c9dcbec4e55b3d2e87064a8cd888e7687dc5129012687035263cd4c
+  fingerprint: 19a28e245c9dcbec4e55b3d2e87064a8cd888e7687dc5129012687035263cd4c
+  sha1: sha256:ed664841965df4b0c0d826663d830abea841950f7cb26d9c4a909a30f85e3e39
+  dependencies: []
+- name: python-buildpack-cflinuxfs5
+  version: c02f43158c1dc281ad2cee69cc75034119789240b2aac80e386d8df2e97188fb
+  fingerprint: c02f43158c1dc281ad2cee69cc75034119789240b2aac80e386d8df2e97188fb
+  sha1: sha256:3951b8dfe8d824bae64cf65e80a2690b4501603beffbe320f5ad9e193d58079a
+  dependencies: []
+license:
+  version: db4c77b7cef4888832a6e02de3f2f336a0aaa186eaaa5fb9ad84631ce64a1063
+  fingerprint: db4c77b7cef4888832a6e02de3f2f336a0aaa186eaaa5fb9ad84631ce64a1063
+  sha1: sha256:62d508cdb442644b7f88770c182ce72107d5633d16fec8507057f9eb3990d885
